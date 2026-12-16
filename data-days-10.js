@@ -1,0 +1,28 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 10: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["10"] = {
+"1001": [["paleo",14837,1972,"died"],["paleo",1335881,1799,"died"],["paleo",3172095,1904,"died"],["paleo",553894,1933,"died"]],
+"1002": [["paleo",442231,1958,"died"],["paleo",60622,1848,"died"],["paleo",63773,1906,"born"],["paleo",974834,1891,"born"]],
+"1003": [["paleo",555781,1940,"born"],["paleo",957131,1910,"born"],["paleo",1371885,1936,"died"],["paleo",3488075,2019,"died"],["paleo",7298054,1961,"died"]],
+"1005": [["paleo",54828,1972,"died"],["paleo",547714,1883,"died"],["paleo",5371678,1925,"born"],["paleo",385418,1945,"born"]],
+"1006": [["paleo",319603,1984,"died"],["paleo",57802,1853,"died"],["paleo",1063371,1960,"died"]],
+"1007": [["paleo",442937,1847,"died"],["paleo",85253,1860,"born"],["paleo",98707,1929,"died"]],
+"1008": [["paleo",75909,1876,"born"]],
+"1009": [["paleo",62761,1850,"born"],["paleo",951610,1863,"born"],["paleo",905900,1893,"died"],["paleo",442020,1856,"born"]],
+"1010": [["paleo",72659,1810,"born"],["paleo",376090,1802,"born"]],
+"1011": [["paleo",562813,1957,"born"],["paleo",1041829,1861,"born"],["paleo",5371678,2021,"died"]],
+"1013": [["museum",706441,1907,"opened"],["paleo",76432,1821,"born"],["paleo",57802,1771,"born"],["paleo",542059,1835,"born"],["paleo",1702168,1820,"born"]],
+"1014": [["paleo",982125,1925,"born"],["paleo",1849937,1885,"died"]],
+"1015": [["paleo",442231,1880,"born"],["paleo",2736960,1846,"born"]],
+"1016": [["paleo",86176,1814,"born"]],
+"1017": [["museum",1966699,1771,"founded"],["paleo",76705,1877,"died"],["paleo",530114,2000,"died"]],
+"1018": [["paleo",729917,1791,"died"],["paleo",1263184,1856,"born"],["paleo",18681633,2004,"died"]],
+"1020": [["paleo",547384,1936,"died"],["paleo",523415,1869,"born"],["paleo",1241283,2024,"died"],["paleo",67395,1969,"died"],["paleo",504836,1864,"died"]],
+"1022": [["paleo",361900,1871,"died"],["paleo",624998,1809,"born"],["paleo",2499289,1917,"born"]],
+"1024": [["paleo",89410,1845,"born"],["paleo",956848,1788,"born"]],
+"1025": [["paleo",1287538,1856,"born"],["paleo",2959722,1889,"died"]],
+"1027": [["paleo",78779,1869,"died"]],
+"1028": [["paleo",2886761,1867,"born"],["paleo",97218,1913,"died"]],
+"1029": [["museum",663025,1794,"founded"],["paleo",299756,1831,"born"],["paleo",954811,1960,"died"]],
+"1030": [["paleo",2960456,1866,"born"],["paleo",523415,1945,"died"],["paleo",1450997,1830,"born"]],
+"1031": [["paleo",3323000,1960,"born"]]
+};
